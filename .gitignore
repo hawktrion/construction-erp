@@ -1,0 +1,45 @@
+# Environment and secrets
+!.env.example
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# CodeIgniter runtime files
+/writable/cache/*
+/writable/logs/*
+/writable/session/*
+/writable/uploads/*
+/writable/debugbar/*
+!/writable/cache/index.html
+!/writable/logs/index.html
+!/writable/session/index.html
+!/writable/uploads/index.html
+!/writable/debugbar/.gitignore
+
+# Build and test artifacts
+/build/
+coverage/
+.phpunit.result.cache
+/.phpunit.cache/
+
+# PHP tooling
+.php_cs.cache
+.php-cs-fixer.cache
+
+# Editor and IDE files
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*~
+config.bat
